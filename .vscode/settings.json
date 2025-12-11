@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "WEB-INF\\classes"
+    ],
+    "java.project.referencedLibraries": [
+        "d:\\99zwgcode\\Test3\\WEB-INF\\lib\\servlet-api.jar"
+    ]
+}

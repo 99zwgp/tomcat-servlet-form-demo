@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>用户信息表单</title>
+    <style>
+      /* 简单样式，优化表单布局 */
+      .form-group {
+        margin: 10px 0;
+      }
+      label {
+        display: inline-block;
+        width: 100px;
+      }
+      #result {
+        margin-top: 20px;
+        padding: 10px;
+        border: 1px solid #ccc;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>用户信息提交表单</h1>
+    <!-- 表单：不设置action和method（由Ajax控制） -->
+    <form id="userForm">
+      <!-- 1. 文本字段（姓名） -->
+      <div class="form-group">
+        <label for="username">姓名：</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+
+      <!-- 2. 密码字段 -->
+      <div class="form-group">
+        <label for="password">密码：</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+
+      <!-- 3. 文本区域（个人简介） -->
+      <div class="form-group">
+        <label for="intro">个人简介：</label>
+        <textarea id="intro" name="intro" rows="3" cols="30"></textarea>
+      </div>
+
+      <!-- 4. 单选按钮（性别） -->
+      <div class="form-group">
+        <label>性别：</label>
+        <input type="radio" id="gender-female" name="gender" value="female" checked /> 女
+        <input type="radio" id="gender-male" name="gender" value="male" /> 男
+      </div>
+
+      <!-- 5. 复选框（兴趣爱好） -->
+      <div class="form-group">
+        <label>兴趣爱好：</label>
+        <input type="checkbox" name="hobbies" value="reading" /> 阅读
+        <input type="checkbox" name="hobbies" value="sports" /> 运动
+        <input type="checkbox" name="hobbies" value="coding" /> 编程
+      </div>
+
+      <!-- 6. 选择列表（学历） -->
+      <div class="form-group">
+        <label for="education">学历：</label>
+        <select id="education" name="education">
+          <option value="highschool">高中</option>
+          <option value="college" selected>大专</option>
+          <option value="bachelor">本科</option>
+          <option value="master">硕士</option>
+        </select>
+      </div>
+
+      <!-- 7. 按钮（重置）和提交按钮 -->
+      <div class="form-group">
+        <label></label>
+        <button type="reset">重置</button>
+        <button type="button" id="submitBtn">提交</button>
+      </div>
+    </form>
+
+    <!-- 后端返回结果显示区域 -->
+    <div id="result"></div>
+
+    <!-- 引入Ajax逻辑 -->
+    <script src="form.js"></script>
+  </body>
+</html>
